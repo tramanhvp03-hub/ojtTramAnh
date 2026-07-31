@@ -1,3 +1,3 @@
-messageToast("Hellooooo");
-messageToast("Hiiiiiiii");
-messageToast("hkcbaduou");
+messageToast("Hellooo");
+messageToast("Hiiiii");
+messageToast("hkduou");
